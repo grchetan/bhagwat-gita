@@ -57,6 +57,8 @@ const translations: Record<Language, Record<string, string>> = {
     ch16_subtitle: "The Division Between Divine and Demoniac Natures",
     ch17_title: "Sraddhatraya Vibhaga Yoga",
     ch17_subtitle: "The Threefold Division of Faith",
+    ch18_title: "Moksha Sanyasa Yoga",
+    ch18_subtitle: "The Perfection of Renunciation and Surrender",
     
     // Chapter Pills & Switcher
     select_chapter: "Select Chapter:",
@@ -157,6 +159,8 @@ const translations: Record<Language, Record<string, string>> = {
     ch16_subtitle: "दैवी और आसुरी प्रवृत्तियों तथा सम्पदा का विभाग और मोक्ष-बंधन का रहस्य",
     ch17_title: "श्रद्धात्रयविभाग योग",
     ch17_subtitle: "शास्त्रविधि से रहित स्वाभाविक श्रद्धा, आहार, यज्ञ, तप और दान का त्रिविध भेद",
+    ch18_title: "मोक्षसंन्यास योग",
+    ch18_subtitle: "संन्यास व त्याग का मर्म, कर्म-तत्त्व, तथा परम शरणागति और गीता-उपसंहार",
     
     // Chapter Pills & Switcher
     select_chapter: "अध्याय चुनें:",
@@ -257,6 +261,8 @@ const translations: Record<Language, Record<string, string>> = {
     ch16_subtitle: "దైవీ మరియు ఆసురీ సంపదల విభాగము",
     ch17_title: "శ్రద్ధాత్రయ విభాగ యోగము",
     ch17_subtitle: "త్రివిధ శ్రద్ధల మరియు త్రివిధ ఆహార యజ్ఞ తపస్సుల వివేకము",
+    ch18_title: "మోక్ష సన్న్యాస యోగము",
+    ch18_subtitle: "సన్న్యాస త్యాగ తత్వము, కర్మ వివేకము మరియు పరమ శరణాగతి",
     
     // Chapter Pills & Switcher
     select_chapter: "అధ్యాయం ఎంచుకోండి:",

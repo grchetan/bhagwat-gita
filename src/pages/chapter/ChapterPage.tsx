@@ -20,6 +20,7 @@ import { chapter14Shlokas } from "../../data/chapter14";
 import { chapter15Shlokas } from "../../data/chapter15";
 import { chapter16Shlokas } from "../../data/chapter16";
 import { chapter17Shlokas } from "../../data/chapter17";
+import { chapter18Shlokas } from "../../data/chapter18";
 import "../../styles/pages-style/chapterPage.css";
 
 // Styled vector Peacock Feather (More Pankh) SVG component representing Sri Krishna
@@ -592,6 +593,37 @@ const chapterData: Record<string, ChapterData> = {
     },
     totalShlokas: 28,
     shlokas: chapter17Shlokas,
+  },
+  "18": {
+    number: 18,
+    titleKey: "ch18_title",
+    subKey: "ch18_subtitle",
+    sanskritTitle: "मोक्षसंन्यास योग",
+    englishTitle: "Moksha Sanyasa Yoga",
+    introduction:
+      "श्रीमद्भगवद्गीता का अठारहवाँ और अंतिम अध्याय 'मोक्षसंन्यास योग' संपूर्ण गीता के अद्भुत ज्ञान का महासागर और दिव्य उपसंहार है। अर्जुन द्वारा पूछे गए 'संन्यास' और 'त्याग' के अंतर से प्रारंभ होकर भगवान श्रीकृष्ण स्पष्ट करते हैं कि स्वधर्म को छोड़ना त्याग नहीं, बल्कि कर्मों के फल की आसक्ति को त्यागकर निष्काम भाव से कर्तव्य करना ही सच्चा सात्त्विक त्याग है। इस अध्याय में कर्म के पाँच कारण, तीनों गुणों के अनुसार ज्ञान, कर्म, कर्ता, बुद्धि, धृति और सुख के भेद, तथा चारों वर्णों के स्वाभाविक कर्मों का सुंदर विश्लेषण है। अंत में भगवान संपूर्ण गीता का परम गोपनीय सार — 'सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज' (परम शरणागति) प्रदान करते हैं, जिससे अर्जुन का मोह सदा के लिए नष्ट हो जाता है।",
+    keyThemes: {
+      en: [
+        "Sannyasa vs. Tyaga: Renouncing desire-driven selfish actions while performing righteous duties without attachment to results.",
+        "Threefold Action, Knowledge & Happiness: How Sattva, Rajas, and Tamas govern human intellect, determination, work, and joy.",
+        "Swadharma & Excellence: Attaining spiritual perfection by worshiping the Divine through one's own natural duty and work.",
+        "The Ultimate Surrender (Charama Shloka): Letting go of all anxieties and taking complete refuge in the Supreme Lord for liberation.",
+      ],
+      hi: [
+        "संन्यास बनाम त्याग: सकाम कर्मों का त्याग संन्यास है, और समस्त कर्तव्य कर्मों के फल की आसक्ति छोड़ना ही सच्चा 'त्याग' है।",
+        "ज्ञान, कर्म, कर्ता, बुद्धि, धृति और सुख के त्रिविध भेद: सत्त्व, रज और तम गुणों के अनुसार मानव जीवन के हर पहलू का सूक्ष्म विज्ञान।",
+        "स्वधर्म पालन से सिद्धि: अपने स्वाभाविक कर्तव्य-कर्म के द्वारा ही परमात्मा की पूजा करके परम सिद्धि प्राप्त करने का सहज मार्ग।",
+        "परम शरणागति (चरम श्लोक): 'सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज' — संपूर्ण गीता का परम गोपनीय और मोक्षदायी अंतिम संदेश।",
+      ],
+      te: [
+        "సన్న్యాసము మరియు త్యాగము: కామ్య కర్మలను విడుచుట సన్న్యాసము, సమస్త కర్మఫల ఆసక్తిని విడుచుటే నిజమైన సాత్త్విక త్యాగము.",
+        "త్రివిధ జ్ఞాన కర్మ బుద్ధి సుఖములు: సత్త్వ, రజో, తమో గుణముల ప్రకారము మానవుని బుద్ధి, ధృతి మరియు ఆనందముల విశ్లేషణ.",
+        "స్వధర్మ ఆచరణ ద్వారా సిద్ధి: తన సహజ కర్తవ్య కర్మతోనే పరమాత్మను అర్చించి పరమ సిద్ధిని పొందు మార్గము.",
+        "పరమ శరణాగతి: 'సర్వధర్మాన్ పరిత్యజ్య మామేకం శరణం వ్రజ' — సమస్త భగవద్గీత యొక్క పరమ సారము మరియు మోక్ష సందేశము.",
+      ],
+    },
+    totalShlokas: 78,
+    shlokas: chapter18Shlokas,
   },
 };
 

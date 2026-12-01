@@ -20,7 +20,7 @@ const ChaptersPage = () => {
     { number: 15, title: "Purusottama Yoga", subtitle: "The Supreme Divine Personality", shlokas: 20, available: true },
     { number: 16, title: "Daivasura Sampad Vibhaga Yoga", subtitle: "The Divine and Demoniac Natures", shlokas: 24, available: true },
     { number: 17, title: "Sraddhatraya Vibhaga Yoga", subtitle: "The Threefold Division of Faith", shlokas: 28, available: true },
-    { number: 18, title: "Moksa Opadesa Yoga", subtitle: "The Perfection of Renunciation", shlokas: 78, available: false },
+    { number: 18, title: "Moksa Opadesa Yoga", subtitle: "The Perfection of Renunciation", shlokas: 78, available: true },
   ];
 
   return (

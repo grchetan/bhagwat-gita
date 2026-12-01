@@ -155,6 +155,13 @@ const Navbar = () => {
       path: "/chapter/17",
       shlokas: 28,
     },
+    {
+      number: 18,
+      titleKey: "ch18_title",
+      subKey: "ch18_subtitle",
+      path: "/chapter/18",
+      shlokas: 78,
+    },
   ];
 
   const languages: { code: Language; label: string; nativeName: string; flag: string }[] = [
